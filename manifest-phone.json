@@ -1,20 +1,20 @@
 {
-  "version": "1.10.0",
-  "file": "pkg-b60324535bbe.enc",
-  "sha256": "0eda4c15d2bdde9d8086123d7ac4d9d532ee2cd28e86fe4a5b945e4d784868e9",
-  "signature": "tjLCBlayS/U27Ln2wbhoCv92oPSVRfbOHkLR92hwiWU0STbuN4TPCRbiWJuVLi3035zSsxB0MWKyYq4Mm6IPBg==",
-  "size": 22173343,
+  "version": "1.10.1",
+  "file": "pkg-b9f1bdeb8c3c.enc",
+  "sha256": "1cd000a23dcabc2edae52b60564d5d9cd1321e76a710a46e406654611ccadcf4",
+  "signature": "uTU8ueU5nJrBHT1kKnOlAKbt1KM3AraV4IPnpQ0LVs79Cv6yK4cL1SHr0i4AjzUCpF2SSZoKpwO6ldQCiiSMDw==",
+  "size": 22177439,
   "parts": [
     {
-      "file": "pkg-b60324535bbe.enc.part01",
-      "sha256": "49c8c8712b7797c7cac213fa06840ffd6c1e4c7dc82d5f779ec86835d3efa515",
+      "file": "pkg-b9f1bdeb8c3c.enc.part01",
+      "sha256": "8e38e265fccea2d267651502df514c176d42b098f7ddfcfa938a19cf8c49b94f",
       "size": 16777216
     },
     {
-      "file": "pkg-b60324535bbe.enc.part02",
-      "sha256": "7005e27e097abd1f86a4915410ddebce5e9704f5751775a32162bdc00de34cb0",
-      "size": 5396127
+      "file": "pkg-b9f1bdeb8c3c.enc.part02",
+      "sha256": "d9cbb8c682ec174efdb060ae7f5336ce887bc3c469a5944ed264f00e77e5edd6",
+      "size": 5400223
     }
   ],
-  "notes": "新增手機線上更新（自動檢查新版、下載驗證後系統安裝確認）；手機更新完再按自更新把手錶版傳到手錶。手錶本版只升版號，掃描/靠近解鎖/控制未動。"
+  "notes": "修正：系統代聽按鈕回饋、額度黃字不常駐、播放器藍牙同步歌名封面音量與反應速度"
 }
