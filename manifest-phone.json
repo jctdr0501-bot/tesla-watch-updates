@@ -1,20 +1,20 @@
 {
-  "version": "1.10.1",
-  "file": "pkg-b9f1bdeb8c3c.enc",
-  "sha256": "1cd000a23dcabc2edae52b60564d5d9cd1321e76a710a46e406654611ccadcf4",
-  "signature": "uTU8ueU5nJrBHT1kKnOlAKbt1KM3AraV4IPnpQ0LVs79Cv6yK4cL1SHr0i4AjzUCpF2SSZoKpwO6ldQCiiSMDw==",
-  "size": 22177439,
+  "version": "1.11.0",
+  "file": "pkg-9aa6f9ac42c4.enc",
+  "sha256": "bb04112849d6241d4d83b2f4d0805125ccfa5ae8f1138fc74c43d1f2b898914e",
+  "signature": "gHa/wEw4tvR9d6E7vUHBzwHV9r7AY0Q7q7QNzmWA1bqlx8GCmOvOHTJrdERukzNRY4W4goJ8Ux4/UE8GD877CQ==",
+  "size": 22185631,
   "parts": [
     {
-      "file": "pkg-b9f1bdeb8c3c.enc.part01",
-      "sha256": "8e38e265fccea2d267651502df514c176d42b098f7ddfcfa938a19cf8c49b94f",
+      "file": "pkg-9aa6f9ac42c4.enc.part01",
+      "sha256": "59a28062f89c910964c839a66fac0ecf564cda667d77f929f56bdbe189fe2825",
       "size": 16777216
     },
     {
-      "file": "pkg-b9f1bdeb8c3c.enc.part02",
-      "sha256": "d9cbb8c682ec174efdb060ae7f5336ce887bc3c469a5944ed264f00e77e5edd6",
-      "size": 5400223
+      "file": "pkg-9aa6f9ac42c4.enc.part02",
+      "sha256": "89a644ed819a9d315af10f51b69b69edc743f4ca83ef2b18af35b94b6ec871ee",
+      "size": 5408415
     }
   ],
-  "notes": "修正：系統代聽按鈕回饋、額度黃字不常駐、播放器藍牙同步歌名封面音量與反應速度"
+  "notes": "手機位置閘門+Wi-Fi白名單多選、系統代聽宣告修正、手錶額度改放資訊頁"
 }
