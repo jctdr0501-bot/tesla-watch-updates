@@ -1,20 +1,20 @@
 {
-  "version": "1.12.5",
-  "file": "pkg-3a70318ae907.enc",
-  "sha256": "d8305ffc32fe8710924e30dd99573994103441c93aaa566394a86fffb7e46ba9",
-  "signature": "qasSKOdvpOIjaFOlpkK92r61OHP9hbGCiC3Q+zb5TzQ7PYe7gblYME1bpqRaBC4r9jYAvBfdaOIHmCDrS2SVAQ==",
-  "size": 22242975,
+  "version": "1.12.6",
+  "file": "pkg-a46b6e3c449f.enc",
+  "sha256": "07b0e07f7f0a40beb4d827e987844f449bde1b03d6daa34d6073e8b5754ed079",
+  "signature": "2sFGdRhdxyfhY75CVG15IGfZuLSRvx8VZM0JRtbpjeVSLvtKPfxGdKw/ruMTUpVtGWgRFiFR10drnyZTLfWRAg==",
+  "size": 22263455,
   "parts": [
     {
-      "file": "pkg-3a70318ae907.enc.part01",
-      "sha256": "f96c331c560ea41ed72143dc5f349e62fdb0045e001849b1c26c80622a730f36",
+      "file": "pkg-a46b6e3c449f.enc.part01",
+      "sha256": "3a46cdef9e1934c31902f773b1b5919ce3096516b61ca54c18f447b2586f37fe",
       "size": 16777216
     },
     {
-      "file": "pkg-3a70318ae907.enc.part02",
-      "sha256": "eef70c1105bc70242f975e6d71db6103e89f09d85b79188d50678fd7cf6662c6",
-      "size": 5465759
+      "file": "pkg-a46b6e3c449f.enc.part02",
+      "sha256": "6ad7e795e1e8e14261a475a81f5664b4f3cdaa426e12adfb218e34068f2bc0e6",
+      "size": 5486239
     }
   ],
-  "notes": "修正線上更新下載極慢與斷線整包失敗：兩分片平行下載、256KB緩衝、非同步寫檔、Range斷點續傳、失敗自動重試3次、進度顯示速度與剩餘時間、前景服務保活切App不中斷；診斷真實性（autoConnect命中計入解鎖路徑、NFC偏好路由留痕、閘門距離標定位誤差）；解鎖邏輯未動"
+  "notes": "簡化靠近解鎖：刪降級/額度/位置閘門擋授權與移動亮屏掃描窗，autoConnect連上直接接手授權不釋放重連，殭屍連線真封包判活重建，鎖舊值標示；NFC貼卡頁保持亮屏60秒倒數（Tile直達），診斷記貼卡螢幕狀態。未實機驗證。"
 }
