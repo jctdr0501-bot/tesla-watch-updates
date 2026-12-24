@@ -1,20 +1,20 @@
 {
-  "version": "1.12.2",
-  "file": "pkg-93eb15ff0f45.enc",
-  "sha256": "f6d873579b5f9940bdb35c90a9f62fa37464bd0eb4b2652144272ac796f08a70",
-  "signature": "fDzzZVvXCDdaiYVMFWdzc8wyTfo7lhC2syC4mCZ4tjzmNyMkkrQGCsdypvZ8MEsb1EMI6SXt4DACOvp81ugrBg==",
-  "size": 22222495,
+  "version": "1.12.3",
+  "file": "pkg-39c22553d647.enc",
+  "sha256": "891150eefd7ceae86fff27d8aea708572486ae5c91cc1debb329fbe264ccee19",
+  "signature": "lQMOgrTAgKaJ1QG2PVKWX7tGtAxoe8VCN4pE4Pg4/eOUrt3a6IUoIdxws9mKtnvHwiGxNIzUusZPgCEIN+W4Bw==",
+  "size": 22230687,
   "parts": [
     {
-      "file": "pkg-93eb15ff0f45.enc.part01",
-      "sha256": "4ba7085591eadc99574c890a0502304fc2b20082ce8146119e0a0b7b95adb9bb",
+      "file": "pkg-39c22553d647.enc.part01",
+      "sha256": "e0783f1e12a1cb287aea47ba7004220757e2b76a3b78d6a55d382e1464709a96",
       "size": 16777216
     },
     {
-      "file": "pkg-93eb15ff0f45.enc.part02",
-      "sha256": "957fe7475b3cf3bedbed997639dcd45b8d29271cc8e67ac71807f5fcdfb7fc4e",
-      "size": 5445279
+      "file": "pkg-39c22553d647.enc.part02",
+      "sha256": "fb4f7aed36a80b3d0ba0df0ee603444a634bbd6a8298a04893a0b2d25ad5b7d2",
+      "size": 5453471
     }
   ],
-  "notes": "修正位置閘門far仍掃描耗電：far背景掃描全停、移動/亮屏不覆寫、卸載掃描一併停，只留autoConnect待命；車座標顯示來源與更新時間，超過24小時判定降unknown不擋掃描；診斷加far證明計數"
+  "notes": "開App首讀直讀不誤喚醒、手動更新408才確認喚醒、停等D判定與PRND一致、電量對照原廠usable、首頁訊息隔離安裝偵測"
 }
