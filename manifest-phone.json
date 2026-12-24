@@ -1,20 +1,20 @@
 {
-  "version": "1.12.6",
-  "file": "pkg-a46b6e3c449f.enc",
-  "sha256": "07b0e07f7f0a40beb4d827e987844f449bde1b03d6daa34d6073e8b5754ed079",
-  "signature": "2sFGdRhdxyfhY75CVG15IGfZuLSRvx8VZM0JRtbpjeVSLvtKPfxGdKw/ruMTUpVtGWgRFiFR10drnyZTLfWRAg==",
-  "size": 22263455,
+  "version": "1.12.8",
+  "file": "pkg-407194792db9.enc",
+  "sha256": "87b789218219dd9f14c2020a43da3bec1561617d4c431deb2665c2556be6e95e",
+  "signature": "vo70J4RAK8lxODiLzOvvgiagUMDUpZ8cXpwFM/SFZ7FlyVsJjEMwLbjHRhUXqvjwgVwape1aHZpwvgIZmaxUDw==",
+  "size": 22316788,
   "parts": [
     {
-      "file": "pkg-a46b6e3c449f.enc.part01",
-      "sha256": "3a46cdef9e1934c31902f773b1b5919ce3096516b61ca54c18f447b2586f37fe",
+      "file": "pkg-407194792db9.enc.part01",
+      "sha256": "33140bad05cb93089554d2c0aee266db6b5ac06c7c86c7ad5b3f0c0c09de02a9",
       "size": 16777216
     },
     {
-      "file": "pkg-a46b6e3c449f.enc.part02",
-      "sha256": "6ad7e795e1e8e14261a475a81f5664b4f3cdaa426e12adfb218e34068f2bc0e6",
-      "size": 5486239
+      "file": "pkg-407194792db9.enc.part02",
+      "sha256": "f17457bd528578826407990fbc9cdaa530763c4cfc067a54f8c78574c0e7db9f",
+      "size": 5539572
     }
   ],
-  "notes": "簡化靠近解鎖：刪降級/額度/位置閘門擋授權與移動亮屏掃描窗，autoConnect連上直接接手授權不釋放重連，殭屍連線真封包判活重建，鎖舊值標示；NFC貼卡頁保持亮屏60秒倒數（Tile直達），診斷記貼卡螢幕狀態。未實機驗證。"
+  "notes": "亮屏藍牙每秒同步、媒體暫停音量同步修、前景離車退避、授權逾時不拆、NFC貼卡控制頁第一排可替換、鎖頭綠鎖紅開"
 }
