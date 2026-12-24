@@ -1,20 +1,20 @@
 {
-  "version": "1.12.3",
-  "file": "pkg-39c22553d647.enc",
-  "sha256": "891150eefd7ceae86fff27d8aea708572486ae5c91cc1debb329fbe264ccee19",
-  "signature": "lQMOgrTAgKaJ1QG2PVKWX7tGtAxoe8VCN4pE4Pg4/eOUrt3a6IUoIdxws9mKtnvHwiGxNIzUusZPgCEIN+W4Bw==",
-  "size": 22230687,
+  "version": "1.12.4",
+  "file": "pkg-7828ca17d0e8.enc",
+  "sha256": "ba85000b89142041268b0b962a4540d710bfb36453a41edf1ea972d27d1789da",
+  "signature": "2PBNPGrNsJUNu0uxUX6I2GMuBTqTiAvlCTnteePvpyq/1Ks+pbFzvyrillf8vUT6hHzsxyY+odXLLeaX4PZUCw==",
+  "size": 22234783,
   "parts": [
     {
-      "file": "pkg-39c22553d647.enc.part01",
-      "sha256": "e0783f1e12a1cb287aea47ba7004220757e2b76a3b78d6a55d382e1464709a96",
+      "file": "pkg-7828ca17d0e8.enc.part01",
+      "sha256": "3fef25f044aa02fa8c152d03f3543ac4c6fb6fb9eb01ddab8cc2304ed696a293",
       "size": 16777216
     },
     {
-      "file": "pkg-39c22553d647.enc.part02",
-      "sha256": "fb4f7aed36a80b3d0ba0df0ee603444a634bbd6a8298a04893a0b2d25ad5b7d2",
-      "size": 5453471
+      "file": "pkg-7828ca17d0e8.enc.part02",
+      "sha256": "4d0c96db9bcc87fedf0cb0cc092b479f93978b346d15aeac90567b70f53783e4",
+      "size": 5457567
     }
   ],
-  "notes": "開App首讀直讀不誤喚醒、手動更新408才確認喚醒、停等D判定與PRND一致、電量對照原廠usable、首頁訊息隔離安裝偵測"
+  "notes": "修解鎖迴歸(autoConnect命中必授權/前景在車旁必授權)、NFC前景搶路由+預熱+階段診斷、同步鍵休眠必跳喚醒確認、休眠舊狀態灰化與最後播放、受限功能只具名提示不常駐紅字、媒體遠端修復"
 }
