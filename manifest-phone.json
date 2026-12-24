@@ -1,20 +1,20 @@
 {
-  "version": "1.11.0",
-  "file": "pkg-9aa6f9ac42c4.enc",
-  "sha256": "bb04112849d6241d4d83b2f4d0805125ccfa5ae8f1138fc74c43d1f2b898914e",
-  "signature": "gHa/wEw4tvR9d6E7vUHBzwHV9r7AY0Q7q7QNzmWA1bqlx8GCmOvOHTJrdERukzNRY4W4goJ8Ux4/UE8GD877CQ==",
-  "size": 22185631,
+  "version": "1.12.0",
+  "file": "pkg-8ee022bf472a.enc",
+  "sha256": "cdfea00c17af7ce7f87b953416c0dea6948f5c828a9e839f5a6314ca72b87a50",
+  "signature": "MnyJhdzKjCriwjqzI4DQNx7e/mYUDxk42fFOuY8JlFJ/K+Q87dTDhomyIHTwsiRAQgyi1gSAWKxhvK5zxU0LCw==",
+  "size": 22218399,
   "parts": [
     {
-      "file": "pkg-9aa6f9ac42c4.enc.part01",
-      "sha256": "59a28062f89c910964c839a66fac0ecf564cda667d77f929f56bdbe189fe2825",
+      "file": "pkg-8ee022bf472a.enc.part01",
+      "sha256": "5bfc5094b2d2fb8ec1b0d6b002d6af5807cbbead52a36cdbed408cd97d045569",
       "size": 16777216
     },
     {
-      "file": "pkg-9aa6f9ac42c4.enc.part02",
-      "sha256": "89a644ed819a9d315af10f51b69b69edc743f4ca83ef2b18af35b94b6ec871ee",
-      "size": 5408415
+      "file": "pkg-8ee022bf472a.enc.part02",
+      "sha256": "7b5c1ec2e93bc56dd296749572a509f8f01878a45b6653ae7f346c86c1624ccf",
+      "size": 5441183
     }
   ],
-  "notes": "手機位置閘門+Wi-Fi白名單多選、系統代聽宣告修正、手錶額度改放資訊頁"
+  "notes": "autoConnect常駐待命、NFC鑰匙、全欄位藍牙同步、時間戳修正、移除系統代聽、額度計數校正、位置閘門診斷原因"
 }
