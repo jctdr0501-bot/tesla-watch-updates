@@ -1,20 +1,20 @@
 {
-  "version": "1.12.0",
-  "file": "pkg-8ee022bf472a.enc",
-  "sha256": "cdfea00c17af7ce7f87b953416c0dea6948f5c828a9e839f5a6314ca72b87a50",
-  "signature": "MnyJhdzKjCriwjqzI4DQNx7e/mYUDxk42fFOuY8JlFJ/K+Q87dTDhomyIHTwsiRAQgyi1gSAWKxhvK5zxU0LCw==",
-  "size": 22218399,
+  "version": "1.12.1",
+  "file": "pkg-69ff4d3ebf12.enc",
+  "sha256": "6a4f691599f922e8c2feecded37028c31b9f454bbafad070c6a5d93942122945",
+  "signature": "8Omtomk8b9MBbtvG/BvhCTbOiizw8WEg91mvPolgv6Gi+pqmXmxh45F9Ai5ofQWuoExwrzN+ZWYEWc0H5toQCQ==",
+  "size": 22222495,
   "parts": [
     {
-      "file": "pkg-8ee022bf472a.enc.part01",
-      "sha256": "5bfc5094b2d2fb8ec1b0d6b002d6af5807cbbead52a36cdbed408cd97d045569",
+      "file": "pkg-69ff4d3ebf12.enc.part01",
+      "sha256": "0f25d96c851f62064065083aba45b239f76b5c99baf22183c20c74d147f9d1e4",
       "size": 16777216
     },
     {
-      "file": "pkg-8ee022bf472a.enc.part02",
-      "sha256": "7b5c1ec2e93bc56dd296749572a509f8f01878a45b6653ae7f346c86c1624ccf",
-      "size": 5441183
+      "file": "pkg-69ff4d3ebf12.enc.part02",
+      "sha256": "db563c2bca75bb3f5dd649526c0f3f46c966e4dad7aeb4b33a463588bba1cc39",
+      "size": 5445279
     }
   ],
-  "notes": "autoConnect常駐待命、NFC鑰匙、全欄位藍牙同步、時間戳修正、移除系統代聽、額度計數校正、位置閘門診斷原因"
+  "notes": "修正停車PRND顯示D紅、離車距離公里一位小數、手機狀態自動推手錶與節流黃字拿掉、待命狀態文字反映實際"
 }
