@@ -1,20 +1,20 @@
 {
-  "version": "1.12.12",
-  "file": "pkg-d7292fc48e24.enc",
-  "sha256": "17ccc5bd72ac81826e59e450712894776ed37a43bde6e59adc25f5c7b3f74df4",
-  "signature": "LdvNQ/pS39yR/3NM9O/qz9RkZ8QeKIhOYGk6kyAjPkfnI9GpkSFi+Ijz0kgCtxOBLNEwjsvvkO7Uc3hIARZZDw==",
+  "version": "1.12.13",
+  "file": "pkg-afd4b7b2523a.enc",
+  "sha256": "86e852d1767ebccd359a1ccf57ceb3074a71813555e535a01cb0345bbd56c757",
+  "signature": "YnvDkPz0ZDw9nyhoSBBEmhiMMXbqLYy694CM+xbSDGWzHEr4paU4Xcc6FeTEZY9SuNhQ4M4kXq+m2NelK/v9Bw==",
   "size": 22329076,
   "parts": [
     {
-      "file": "pkg-d7292fc48e24.enc.part01",
-      "sha256": "b711a9d30b3dec5b11f3f1c9abc7fec3eee5b2748ccb21844b7607b5c52708da",
+      "file": "pkg-afd4b7b2523a.enc.part01",
+      "sha256": "ab0b9abd3ae048ba59da6572267b5ba901180359f241d5a6634aaba2af08732e",
       "size": 16777216
     },
     {
-      "file": "pkg-d7292fc48e24.enc.part02",
-      "sha256": "ffe2c09986c4bc442d29c73e72fe3487e37752a13fb19b4b37e5ebc012ef1d51",
+      "file": "pkg-afd4b7b2523a.enc.part02",
+      "sha256": "5dca86358cf1d5b89cdb02d13f31b0290760ce52117614178bfcdf6c1ff63a24",
       "size": 5551860
     }
   ],
-  "notes": "安全車宿拿掉USB供電步（保持→上鎖→哨兵），文案修正：螢幕需清潔模式微光、哨兵靠近只錄影拉門把才推播，完成加手動步驟清單。未實機驗證，等使用者確認。"
+  "notes": "修正手錶控制頁拖曳排序：連續拖不互相覆蓋、拖移換頁不亂跳、邊緣換頁放寬並支援停留換頁。其他功能未動，未實機驗證拖曳手感。"
 }
