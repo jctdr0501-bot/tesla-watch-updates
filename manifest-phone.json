@@ -1,20 +1,20 @@
 {
-  "version": "1.12.10",
-  "file": "pkg-0e203771d981.enc",
-  "sha256": "6473a26436dcccb79b2a32fd12daf2292a2dc222b12c7f5da957425b929b16dc",
-  "signature": "9hzuE+t/pFwG26ZLa9gd3o25mYMOVV46uSz7ZRw0pXyTPkCi6W51D9zgoGqwZRrv42yBIK24Bbp4+Xa0ATbMDg==",
-  "size": 22333172,
+  "version": "1.12.11",
+  "file": "pkg-e72468e3d50b.enc",
+  "sha256": "4685fdc02593f78bf276ece04895d2459ee7c59cd367c4ea933478b91ad0d113",
+  "signature": "wt3T5708x52YCAvri3k//GcetqN50rdJssGhs1WZuXyztDCkX3HWgqbZPdCWGUtwPEWgO2tHvuWSMYzN8QjaDQ==",
+  "size": 22329076,
   "parts": [
     {
-      "file": "pkg-0e203771d981.enc.part01",
-      "sha256": "76f4d28b745689fab3aa760bcc91b58eace0ee7d09f1c28593ed908d82139563",
+      "file": "pkg-e72468e3d50b.enc.part01",
+      "sha256": "207b72654da152ea1c60fff87be861f4daefe50127850abe58d6fbbaae4b671e",
       "size": 16777216
     },
     {
-      "file": "pkg-0e203771d981.enc.part02",
-      "sha256": "2e3e9bef9d7d2fb7b50020d20fc6c7a5fb95025dffdbe7118b7d6ddea039602f",
-      "size": 5555956
+      "file": "pkg-e72468e3d50b.enc.part02",
+      "sha256": "3add7f7ca758a7c3c5be0929dfff78d8380ce28e868a37410ccd5bef386c41c0",
+      "size": 5551860
     }
   ],
-  "notes": "修正手錶播放/暫停雙toggle（播1秒又暫停/暫停後又播）：toggle只送一次、ack後輪詢真狀態確認不補送、確認窗連點擋下、排隊toggle重連不重播；音量/同步/其他邏輯未動。未實機驗證"
+  "notes": "移除手機位置閘門、媒體執行中加速、溫度0.5捨入顯示、方向盤開/關/自動真狀態、座椅自動標籤不推論。未實機驗證，等使用者確認。"
 }
