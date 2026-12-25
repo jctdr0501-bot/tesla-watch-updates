@@ -1,20 +1,20 @@
 {
-  "version": "1.12.11",
-  "file": "pkg-e72468e3d50b.enc",
-  "sha256": "4685fdc02593f78bf276ece04895d2459ee7c59cd367c4ea933478b91ad0d113",
-  "signature": "wt3T5708x52YCAvri3k//GcetqN50rdJssGhs1WZuXyztDCkX3HWgqbZPdCWGUtwPEWgO2tHvuWSMYzN8QjaDQ==",
+  "version": "1.12.12",
+  "file": "pkg-d7292fc48e24.enc",
+  "sha256": "17ccc5bd72ac81826e59e450712894776ed37a43bde6e59adc25f5c7b3f74df4",
+  "signature": "LdvNQ/pS39yR/3NM9O/qz9RkZ8QeKIhOYGk6kyAjPkfnI9GpkSFi+Ijz0kgCtxOBLNEwjsvvkO7Uc3hIARZZDw==",
   "size": 22329076,
   "parts": [
     {
-      "file": "pkg-e72468e3d50b.enc.part01",
-      "sha256": "207b72654da152ea1c60fff87be861f4daefe50127850abe58d6fbbaae4b671e",
+      "file": "pkg-d7292fc48e24.enc.part01",
+      "sha256": "b711a9d30b3dec5b11f3f1c9abc7fec3eee5b2748ccb21844b7607b5c52708da",
       "size": 16777216
     },
     {
-      "file": "pkg-e72468e3d50b.enc.part02",
-      "sha256": "3add7f7ca758a7c3c5be0929dfff78d8380ce28e868a37410ccd5bef386c41c0",
+      "file": "pkg-d7292fc48e24.enc.part02",
+      "sha256": "ffe2c09986c4bc442d29c73e72fe3487e37752a13fb19b4b37e5ebc012ef1d51",
       "size": 5551860
     }
   ],
-  "notes": "移除手機位置閘門、媒體執行中加速、溫度0.5捨入顯示、方向盤開/關/自動真狀態、座椅自動標籤不推論。未實機驗證，等使用者確認。"
+  "notes": "安全車宿拿掉USB供電步（保持→上鎖→哨兵），文案修正：螢幕需清潔模式微光、哨兵靠近只錄影拉門把才推播，完成加手動步驟清單。未實機驗證，等使用者確認。"
 }
