@@ -1,20 +1,20 @@
 {
-  "version": "1.12.14",
-  "file": "pkg-1d93841ee1fb.enc",
-  "sha256": "1bf15c43d08f8648899d9b4e13cff2960234c973b1330c4283a41440f1d1f5b7",
-  "signature": "MG8vHv7Iu315+KqwXKLP8JhhpHy8oCK/c0LiGXUU1e6Pu8UwRnzR9TfpjePmGkJzKdVZ3OfJ7PE0RZJqaq/ECA==",
-  "size": 22329076,
+  "version": "1.12.15",
+  "file": "pkg-4139fd4bd097.enc",
+  "sha256": "90a51abe6428c784428a2882b4b69286601d1ab53056bee77806b64a3020c4cf",
+  "signature": "Zq37AzgbDFUIsMfLZJowdhoHiUE/0C3sESRSR/GdOOP5boPwNh06M0MzDNJHGu19pRDCRl2iovkc7IEmtyNQCw==",
+  "size": 22345460,
   "parts": [
     {
-      "file": "pkg-1d93841ee1fb.enc.part01",
-      "sha256": "48eeb761f79c9b555c822cab8959c6613628fc11aaf47fa0f1cf1543f5a79618",
+      "file": "pkg-4139fd4bd097.enc.part01",
+      "sha256": "816e824afd5aeef503dcff3a4a830986f6cde01f273d1327193dc713511e2a27",
       "size": 16777216
     },
     {
-      "file": "pkg-1d93841ee1fb.enc.part02",
-      "sha256": "bee15f737589b8c8a8785628fcf3eaac12f97c1a6b03971f48455a8ea19c687b",
-      "size": 5551860
+      "file": "pkg-4139fd4bd097.enc.part02",
+      "sha256": "07b99a8ec67526522d539c15cd73586c29cdba7d329da33524b2e6a3c913e858",
+      "size": 5568244
     }
   ],
-  "notes": "前車廂閘門嘗試連車、後車廂/哨兵/鳴笛開放遠端（車旁優先藍牙）、靠近解鎖凍結零改動"
+  "notes": "方向盤加熱四態：自動/1段/2段/關閉，顯示同步車機狀態，點按循環切換；空調未開時先開空調。未實車驗證。"
 }
