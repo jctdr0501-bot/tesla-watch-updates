@@ -1,20 +1,20 @@
 {
-  "version": "1.12.8",
-  "file": "pkg-407194792db9.enc",
-  "sha256": "87b789218219dd9f14c2020a43da3bec1561617d4c431deb2665c2556be6e95e",
-  "signature": "vo70J4RAK8lxODiLzOvvgiagUMDUpZ8cXpwFM/SFZ7FlyVsJjEMwLbjHRhUXqvjwgVwape1aHZpwvgIZmaxUDw==",
-  "size": 22316788,
+  "version": "1.12.9",
+  "file": "pkg-0c8753c82e0c.enc",
+  "sha256": "705c67e1c5a10ca0f79b79847c4c87ac961d285e31567d12b6fb8056c01688d6",
+  "signature": "GCoOVHBeRgW9ybWszCZhLnzrz8qI4DBM3T7RQVQ8QwcqZxz8JAo25W3fjqv1nKxA8yKZXcgULByzLvEwG+ieBQ==",
+  "size": 22329076,
   "parts": [
     {
-      "file": "pkg-407194792db9.enc.part01",
-      "sha256": "33140bad05cb93089554d2c0aee266db6b5ac06c7c86c7ad5b3f0c0c09de02a9",
+      "file": "pkg-0c8753c82e0c.enc.part01",
+      "sha256": "6e5fd809d909138182ee0c07881b0ed428ee035e1159cd3909d81dc0fa7afa98",
       "size": 16777216
     },
     {
-      "file": "pkg-407194792db9.enc.part02",
-      "sha256": "f17457bd528578826407990fbc9cdaa530763c4cfc067a54f8c78574c0e7db9f",
-      "size": 5539572
+      "file": "pkg-0c8753c82e0c.enc.part02",
+      "sha256": "5c3497a71839a33001efa6fe8b70b3172000b4e336fe73820424a5e3c506af2d",
+      "size": 5551860
     }
   ],
-  "notes": "亮屏藍牙每秒同步、媒體暫停音量同步修、前景離車退避、授權逾時不拆、NFC貼卡控制頁第一排可替換、鎖頭綠鎖紅開"
+  "notes": "手錶NFC圖示改手錶貼卡造型、副標感應解鎖；控制第2/3頁手機桌面式拖動插入排序（邊緣跨頁、放開保存、長按不動開編輯清單，首頁不動）。未實機驗證"
 }
