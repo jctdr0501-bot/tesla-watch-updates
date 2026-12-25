@@ -1,20 +1,20 @@
 {
-  "version": "1.12.9",
-  "file": "pkg-0c8753c82e0c.enc",
-  "sha256": "705c67e1c5a10ca0f79b79847c4c87ac961d285e31567d12b6fb8056c01688d6",
-  "signature": "GCoOVHBeRgW9ybWszCZhLnzrz8qI4DBM3T7RQVQ8QwcqZxz8JAo25W3fjqv1nKxA8yKZXcgULByzLvEwG+ieBQ==",
-  "size": 22329076,
+  "version": "1.12.10",
+  "file": "pkg-0e203771d981.enc",
+  "sha256": "6473a26436dcccb79b2a32fd12daf2292a2dc222b12c7f5da957425b929b16dc",
+  "signature": "9hzuE+t/pFwG26ZLa9gd3o25mYMOVV46uSz7ZRw0pXyTPkCi6W51D9zgoGqwZRrv42yBIK24Bbp4+Xa0ATbMDg==",
+  "size": 22333172,
   "parts": [
     {
-      "file": "pkg-0c8753c82e0c.enc.part01",
-      "sha256": "6e5fd809d909138182ee0c07881b0ed428ee035e1159cd3909d81dc0fa7afa98",
+      "file": "pkg-0e203771d981.enc.part01",
+      "sha256": "76f4d28b745689fab3aa760bcc91b58eace0ee7d09f1c28593ed908d82139563",
       "size": 16777216
     },
     {
-      "file": "pkg-0c8753c82e0c.enc.part02",
-      "sha256": "5c3497a71839a33001efa6fe8b70b3172000b4e336fe73820424a5e3c506af2d",
-      "size": 5551860
+      "file": "pkg-0e203771d981.enc.part02",
+      "sha256": "2e3e9bef9d7d2fb7b50020d20fc6c7a5fb95025dffdbe7118b7d6ddea039602f",
+      "size": 5555956
     }
   ],
-  "notes": "手錶NFC圖示改手錶貼卡造型、副標感應解鎖；控制第2/3頁手機桌面式拖動插入排序（邊緣跨頁、放開保存、長按不動開編輯清單，首頁不動）。未實機驗證"
+  "notes": "修正手錶播放/暫停雙toggle（播1秒又暫停/暫停後又播）：toggle只送一次、ack後輪詢真狀態確認不補送、確認窗連點擋下、排隊toggle重連不重播；音量/同步/其他邏輯未動。未實機驗證"
 }
