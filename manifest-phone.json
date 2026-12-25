@@ -1,20 +1,20 @@
 {
-  "version": "1.12.13",
-  "file": "pkg-afd4b7b2523a.enc",
-  "sha256": "86e852d1767ebccd359a1ccf57ceb3074a71813555e535a01cb0345bbd56c757",
-  "signature": "YnvDkPz0ZDw9nyhoSBBEmhiMMXbqLYy694CM+xbSDGWzHEr4paU4Xcc6FeTEZY9SuNhQ4M4kXq+m2NelK/v9Bw==",
+  "version": "1.12.14",
+  "file": "pkg-1d93841ee1fb.enc",
+  "sha256": "1bf15c43d08f8648899d9b4e13cff2960234c973b1330c4283a41440f1d1f5b7",
+  "signature": "MG8vHv7Iu315+KqwXKLP8JhhpHy8oCK/c0LiGXUU1e6Pu8UwRnzR9TfpjePmGkJzKdVZ3OfJ7PE0RZJqaq/ECA==",
   "size": 22329076,
   "parts": [
     {
-      "file": "pkg-afd4b7b2523a.enc.part01",
-      "sha256": "ab0b9abd3ae048ba59da6572267b5ba901180359f241d5a6634aaba2af08732e",
+      "file": "pkg-1d93841ee1fb.enc.part01",
+      "sha256": "48eeb761f79c9b555c822cab8959c6613628fc11aaf47fa0f1cf1543f5a79618",
       "size": 16777216
     },
     {
-      "file": "pkg-afd4b7b2523a.enc.part02",
-      "sha256": "5dca86358cf1d5b89cdb02d13f31b0290760ce52117614178bfcdf6c1ff63a24",
+      "file": "pkg-1d93841ee1fb.enc.part02",
+      "sha256": "bee15f737589b8c8a8785628fcf3eaac12f97c1a6b03971f48455a8ea19c687b",
       "size": 5551860
     }
   ],
-  "notes": "修正手錶控制頁拖曳排序：連續拖不互相覆蓋、拖移換頁不亂跳、邊緣換頁放寬並支援停留換頁。其他功能未動，未實機驗證拖曳手感。"
+  "notes": "前車廂閘門嘗試連車、後車廂/哨兵/鳴笛開放遠端（車旁優先藍牙）、靠近解鎖凍結零改動"
 }
