@@ -1,20 +1,20 @@
 {
-  "version": "1.12.15",
-  "file": "pkg-4139fd4bd097.enc",
-  "sha256": "90a51abe6428c784428a2882b4b69286601d1ab53056bee77806b64a3020c4cf",
-  "signature": "Zq37AzgbDFUIsMfLZJowdhoHiUE/0C3sESRSR/GdOOP5boPwNh06M0MzDNJHGu19pRDCRl2iovkc7IEmtyNQCw==",
-  "size": 22345460,
+  "version": "1.12.16",
+  "file": "pkg-d57ccf5f0a94.enc",
+  "sha256": "fe037d6b5aeead11ffb7b6f7381023846595bbf3a25a4c7a14267cd982269f15",
+  "signature": "q0VMiUvtXV0i0lzZWju+r8/N5tftSI17srhaHxFKVamnv/IzeQsZR6DIdXK85yhMM/0dRnItc1lWSxL0Cqs9Cg==",
+  "size": 22361844,
   "parts": [
     {
-      "file": "pkg-4139fd4bd097.enc.part01",
-      "sha256": "816e824afd5aeef503dcff3a4a830986f6cde01f273d1327193dc713511e2a27",
+      "file": "pkg-d57ccf5f0a94.enc.part01",
+      "sha256": "bf9867b664f65b8c8f6bcc45a6a30749a68f7093b16f86cb9e83b08f21268421",
       "size": 16777216
     },
     {
-      "file": "pkg-4139fd4bd097.enc.part02",
-      "sha256": "07b99a8ec67526522d539c15cd73586c29cdba7d329da33524b2e6a3c913e858",
-      "size": 5568244
+      "file": "pkg-d57ccf5f0a94.enc.part02",
+      "sha256": "5c12ccf7d064e56ff59e104c083108571c22bea53cb63099f0f75415903e4816",
+      "size": 5584628
     }
   ],
-  "notes": "方向盤加熱四態：自動/1段/2段/關閉，顯示同步車機狀態，點按循環切換；空調未開時先開空調。未實車驗證。"
+  "notes": "靠近解鎖單端點省名額、雙連線競態與前景park修正、授權可疑不假裝、舊狀態標年齡、方向盤失敗不卡執行中、指令優先與計時診斷。未實車驗證。"
 }
