@@ -1,20 +1,20 @@
 {
-  "version": "1.12.16",
-  "file": "pkg-d57ccf5f0a94.enc",
-  "sha256": "fe037d6b5aeead11ffb7b6f7381023846595bbf3a25a4c7a14267cd982269f15",
-  "signature": "q0VMiUvtXV0i0lzZWju+r8/N5tftSI17srhaHxFKVamnv/IzeQsZR6DIdXK85yhMM/0dRnItc1lWSxL0Cqs9Cg==",
-  "size": 22361844,
+  "version": "1.12.17",
+  "file": "pkg-189aeae8712c.enc",
+  "sha256": "3ec30276eef01a030f1856701f8afa8b2846c3e783fb81eb9b3082cda871a371",
+  "signature": "zkwyomm18Q2ZMtXGeg4AcXWyrofGmiUDNBe2Frgkhy9pZ8rM61qupa4+PGMo/3QLVGXvLEEwq6lrmgh74TnMCQ==",
+  "size": 22365940,
   "parts": [
     {
-      "file": "pkg-d57ccf5f0a94.enc.part01",
-      "sha256": "bf9867b664f65b8c8f6bcc45a6a30749a68f7093b16f86cb9e83b08f21268421",
+      "file": "pkg-189aeae8712c.enc.part01",
+      "sha256": "ace6e582236c48080c10ecb23553ce3dfd850f626dbde0fcd058872a63a35e81",
       "size": 16777216
     },
     {
-      "file": "pkg-d57ccf5f0a94.enc.part02",
-      "sha256": "5c12ccf7d064e56ff59e104c083108571c22bea53cb63099f0f75415903e4816",
-      "size": 5584628
+      "file": "pkg-189aeae8712c.enc.part02",
+      "sha256": "378c67a8ac029dd059977d0980e0d7c7faed909b811ee5acb35b7be8bcfa0dcb",
+      "size": 5588724
     }
   ],
-  "notes": "靠近解鎖單端點省名額、雙連線競態與前景park修正、授權可疑不假裝、舊狀態標年齡、方向盤失敗不卡執行中、指令優先與計時診斷。未實車驗證。"
+  "notes": "靠近解鎖單連線收斂、授權請求保留補送、可疑清掉補送、寫入逾時不交錯。原功能迴歸全過，未實車驗證。"
 }
