@@ -1,20 +1,20 @@
 {
-  "version": "1.12.17",
-  "file": "pkg-189aeae8712c.enc",
-  "sha256": "3ec30276eef01a030f1856701f8afa8b2846c3e783fb81eb9b3082cda871a371",
-  "signature": "zkwyomm18Q2ZMtXGeg4AcXWyrofGmiUDNBe2Frgkhy9pZ8rM61qupa4+PGMo/3QLVGXvLEEwq6lrmgh74TnMCQ==",
+  "version": "1.12.18",
+  "file": "pkg-d195c1316900.enc",
+  "sha256": "3a5a7ca471d143b6cdb22a07956b20629d622a78b46cbc1612439bdbd5a9f0e9",
+  "signature": "minu0OgkS5wDKj11p+bjYxQPvX7hKlK7wOIsUa2e6u9B20lSuMy06KssF+KV6ApeBAKaPtc7gft3lzfFyq30BA==",
   "size": 22365940,
   "parts": [
     {
-      "file": "pkg-189aeae8712c.enc.part01",
-      "sha256": "ace6e582236c48080c10ecb23553ce3dfd850f626dbde0fcd058872a63a35e81",
+      "file": "pkg-d195c1316900.enc.part01",
+      "sha256": "ac8e94df8adfe9a3ece48536dfece277cd1d14ff9de0accdd064b62193552470",
       "size": 16777216
     },
     {
-      "file": "pkg-189aeae8712c.enc.part02",
-      "sha256": "378c67a8ac029dd059977d0980e0d7c7faed909b811ee5acb35b7be8bcfa0dcb",
+      "file": "pkg-d195c1316900.enc.part02",
+      "sha256": "8ca903a40b458ec43b586a7523e4f61d2b4b69ad20d604504a5eeeea1b00a5e1",
       "size": 5588724
     }
   ],
-  "notes": "靠近解鎖單連線收斂、授權請求保留補送、可疑清掉補送、寫入逾時不交錯。原功能迴歸全過，未實車驗證。"
+  "notes": "修 NFC 貼卡頁觸控穿透誤觸下層按鈕（後行李廂），五個覆蓋層一併攔截觸控；診斷標籤改認證回應次數"
 }
